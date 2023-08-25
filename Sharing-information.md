@@ -5,5 +5,3 @@ AMZ driverless: https://www.amzracing.ch/en/research
 PythonRobotics: https://github.com/AtsushiSakai/PythonRobotics/tree/master
 
 fsd-resources: https://github.com/AMZ-Driverless/fsd-resources
-
-Hello Peter
